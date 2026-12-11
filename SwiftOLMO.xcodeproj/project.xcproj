@@ -10,6 +10,15 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/ml-explore/mlx-swift",
+      "version": {
+        "up-to-next-major-version": "0.33.1",
+      },
+    },
+  ],
   "files": [
     { "kind": "folder", "path": "MyTool", "target-membership": [ "MyTool" ] },
     {
