@@ -1,0 +1,8 @@
+# SwiftOLMO
+
+Hi! This is a Swift implementation of the OLMO2-1B LLM, purely for educational and fun purposes. The intention is to learn how to run these models locally starting
+with a relatively simple model, and then maybe later we'll build some code for running more advanced open-weight models.
+
+This uses Apple's MLX framework for ML-specific array operations.
+
+None of the code or text in this repository was written by AI. This is an artistic, educational, and aesthetic endeavor, not necessarily a practical one.
