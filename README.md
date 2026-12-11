@@ -6,3 +6,9 @@ with a relatively simple model, and then maybe later we'll build some code for r
 This uses Apple's MLX framework for ML-specific array operations.
 
 None of the code or text in this repository was written by AI. This is an artistic, educational, and aesthetic endeavor, not necessarily a practical one.
+
+Helpful MLX docs here:
+
+ - https://www.swift.org/blog/mlx-swift/
+ - https://swiftpackageindex.com/ml-explore/mlx-swift/main/documentation/mlx
+
