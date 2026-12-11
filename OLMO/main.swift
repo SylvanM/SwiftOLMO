@@ -10,3 +10,5 @@ print(a)
 
 let b = a + r
 print(b)
+
+matmul(<#T##a: MLXArray##MLXArray#>, <#T##b: MLXArray##MLXArray#>, stream: .)
