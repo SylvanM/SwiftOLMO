@@ -12,3 +12,13 @@ Helpful MLX docs here:
  - https://www.swift.org/blog/mlx-swift/
  - https://swiftpackageindex.com/ml-explore/mlx-swift/main/documentation/mlx
 
+  Please add this stuff to your `.gitignore`:
+  
+```
+xcuserdata/
+.DS_Store
+build/
+DerivedData/
+```
+
+Eventually, once we download the weights to the model and agree on the path, we'll also ignore those as well.
