@@ -5,7 +5,7 @@
 //  Created by Sylvan Lee Martin on 12/12/26.
 //
 
-import MLX
+internal import MLX
 
 /// An OLMO-specific linear layer, which has only weights and no biases
 struct LinearLayer {

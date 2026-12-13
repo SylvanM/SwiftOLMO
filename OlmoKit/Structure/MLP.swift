@@ -6,7 +6,7 @@
 //
 
 import Foundation
-import MLX
+internal import MLX
 
 /// An activation function to be used in a neural network
 public enum Activation {

@@ -19,6 +19,7 @@ xcuserdata/
 .DS_Store
 build/
 DerivedData/
+weights/
 ```
 
 Eventually, once we download the weights to the model and agree on the path, we'll also ignore those as well.
