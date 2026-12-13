@@ -9,7 +9,7 @@ import Foundation
 import MLX
 
 /// An activation function to be used in a neural network
-enum Activation {
+public enum Activation {
     case identity, sigmoid, tanh, relu, silu
     
     func callAsFunction(_ x: MLXArray) -> MLXArray {
@@ -24,7 +24,7 @@ enum Activation {
 }
 
 /// An OLMO-specific multi-layer perceptron
-struct MLP {
+public struct MLP {
     
     // MARK: Properties
     
