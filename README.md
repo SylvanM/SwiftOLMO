@@ -22,3 +22,7 @@ DerivedData/
 ```
 
 Eventually, once we download the weights to the model and agree on the path, we'll also ignore those as well.
+
+## Organization
+
+The actual functionality of LLMs or whatever is in the `OlmoKit` library which is a helper library for this project, and I'm anticipating everything we do will mostly go in there, since that's what's easily testable, then we just call all of it from the wrapper that is `SwiftOLMO`.
